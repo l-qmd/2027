@@ -1,60 +1,57 @@
-# Become Better
+ Un projet développé en Vibe Coding : apprendre en construisant
 
-*Small actions. Lasting progress.*
+Become Better est un projet personnel imaginé par un apprenti ingénieur en informatique, avec l'envie de transformer une idée en une véritable application mobile.
 
-> **État : lot 1, jamais compilé.** Le code a été écrit sans SDK Flutter.
-> La première exécution de la CI dira s'il reste des erreurs.
+Une particularité importante du projet : je pars quasiment de zéro sur Flutter et Dart. Je ne maîtrise actuellement ni le langage Dart ni le framework Flutter.
 
-## Obtenir l'APK avec GitHub Actions
+Pour donner vie à ce projet, j'ai donc choisi d'expérimenter le Vibe Coding, en m'appuyant fortement sur l'intelligence artificielle pour concevoir et développer cette première version.
 
-1. Crée un dépôt vide (privé si tu veux) sur GitHub.
-2. Dans le dossier du projet :
+Concrètement, l'IA m'accompagne dans :
 
-       git init -b main
-       git add .
-       git commit -m "Lot 1"
-       git remote add origin URL_DU_DEPOT
-       git push -u origin main
+La conception de l'architecture du projet.
 
-3. Onglet **Actions** → dernière exécution **Android** → artefact `become-better-apk`.
-4. Décompresse, copie `app-debug.apk` sur le téléphone et installe-le
-   (autoriser l'installation depuis cette source).
+Le choix des technologies et des outils.
 
-Chaque exécution signe l'APK de debug avec une nouvelle clé : pour installer une
-nouvelle version, il faut désinstaller l'ancienne, **ce qui efface les données**.
-Une clé de signature stable est à mettre en place avant un usage quotidien.
+La génération du code Dart et Flutter.
 
-## Lancer en local (Flutter 3.27.4, SDK Android)
+La création des interfaces et des composants.
 
-    flutter create --platforms=android --org com.darkhi --project-name become_better .
-    rm test/widget_test.dart
-    flutter pub get
-    dart run build_runner build --delete-conflicting-outputs
-    flutter run
-    flutter test
-    flutter build apk --debug
+L'implémentation des fonctionnalités.
 
-## Contenu du lot 1
+La recherche et la correction des erreurs.
 
-- Objectifs : créer, modifier, supprimer, statuts, détail et historique.
-- Habitudes : types, fréquences, minimum / idéal, intention, obstacle et plan.
-- Aujourd'hui : validation, 5 statuts, correction des jours passés, reprise douce.
-- Base Drift/SQLite locale, thèmes clair et sombre (selon le système).
+La documentation technique.
 
-## Règles de calcul
+Pour être totalement transparent, cette première version est essentiellement générée par l'IA. Je ne prétends pas maîtriser le code produit ni être capable, à ce stade, de développer seul une application Flutter de cette ampleur.
 
-- Taux = complètes / (complètes + partielles + manquées).
-- Repos, reports et jours sans saisie ne sont pas des échecs.
-- Jour actif = au moins une réalisation complète ou partielle.
+📚 Apprendre au fur et à mesure
 
-## Pas encore fait
+L'objectif n'est pas simplement de laisser l'IA développer l'application à ma place.
 
-| Lot | Contenu |
-|-----|---------|
-| 2 | Onboarding, Profil (thème), export/import JSON, suppression des données |
-| 3 | Progression (graphiques fl_chart, calendrier) |
-| 4 | Bilans hebdo, mensuel, annuel, export PDF, journal |
-| 5 | Notifications |
+Je souhaite justement utiliser ce projet comme un support d'apprentissage concret pour découvrir Dart, apprendre Flutter et comprendre progressivement les différentes notions de développement mobile.
 
-Limites actuelles : la planification passée est recalculée avec les réglages
-actuels de l'habitude (pas encore d'historique de planning).
+Mon approche sera de :
+
+Me renseigner sur les technologies utilisées.
+
+Apprendre les fondamentaux de Dart et Flutter.
+
+Comprendre le code généré par l'IA.
+
+Poser des questions et approfondir les notions que je ne maîtrise pas.
+
+Tester, modifier et expérimenter par moi-même.
+
+Prendre progressivement davantage d'autonomie dans le développement.
+
+Je considère donc cette première version comme un premier jet et un point de départ, qui évoluera au fil de mes apprentissages.
+
+🎯 Pourquoi partager cette démarche ?
+
+Parce que le développement logiciel évolue, et que je trouve intéressant d'expérimenter de nouvelles façons de créer des applications.
+
+Ce projet me permet de découvrir concrètement les possibilités du Vibe Coding, mais aussi d'en comprendre les limites : le code généré doit être vérifié, compris, testé et amélioré.
+
+Mon objectif final : partir d'une application développée avec l'IA et acquérir progressivement les compétences nécessaires pour comprendre, maintenir et faire évoluer moi-même le projet.
+
+Built with AI. Learning by doing. Becoming better, one step at a time. 🌱
